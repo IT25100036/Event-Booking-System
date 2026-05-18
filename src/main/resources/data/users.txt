@@ -1,0 +1,6 @@
+1|Admin|admin@event.com|admin123|0771234567|1990-01-01|123 Admin Street, Colombo|https://i.pravatar.cc/150?u=admin|ADMIN
+1779013090667|hillor|hilor@gmail.com|123|+94774928631|12/28/2001|123 Street, Colombo|https://i.pravatar.cc/150?u=hilor@gmail.com|CUSTOMER
+1779013259110|jiooo|jio@gmail.com|123456|+94774928631|12/31/2003|123 Street, Colombo|https://i.pravatar.cc/150?u=jio@gmail.com|CUSTOMER
+1779016643520|hillor|jio@gmail.com|123|+94774928631|12/31/2004|123 Street, Colombo|https://i.pravatar.cc/150?u=jio@gmail.com|CUSTOMER
+1779062808861|lioon|lioon5@gmail.com|123456|+94774928631|12/31/2003|123 Street, Colomboo|https://i.pravatar.cc/150?u=lioon5@gmail.com|CUSTOMER
+1779072137577|michell|michel@gmail.com|qawsed|+94774928631|12/31/2004|123 Street, Colomboo|https://i.pravatar.cc/150?u=michel@gmail.com|CUSTOMER
