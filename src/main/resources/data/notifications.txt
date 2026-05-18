@@ -1,0 +1,29 @@
+N1001|hilor@gmail.com|Account Created|Your account has been registered successfully.|2026-05-17T15:48:10.707353600|SUCCESS|false
+N1002|jio@gmail.com|Account Created|Your account has been registered successfully.|2026-05-17T15:50:59.142610500|SUCCESS|false
+N1003|jio@gmail.com|Login Successful|You logged into your account successfully.|2026-05-17T15:51:29.369810900|INFO|false
+N1004|admin@event.com|Login Successful|You logged into your account successfully.|2026-05-17T16:09:09.809110500|INFO|false
+N1005|admin@event.com|Login Successful|You logged into your account successfully.|2026-05-17T16:31:42.907221200|INFO|false
+N1006|jio@gmail.com|Account Created|Your account has been registered successfully.|2026-05-17T16:47:23.575762900|SUCCESS|false
+N1007|jio@gmail.com|E-Ticket Booked|Booking Successful: You have successfully booked your e-ticket.|2026-05-18T05:29:46.275549|SUCCESS|false
+N1008|jio@gmail.com|E-Ticket Booked|Booking Successful: You have successfully booked your e-ticket.|2026-05-18T05:32:39.335739900|SUCCESS|false
+N1009|jio@gmail.com|Booking Cancelled|Your booking has been cancelled by admin.|2026-05-18T05:33:10.352447600|INFO|false
+N1010|jio@gmail.com|Booking Cancelled|Your booking has been cancelled by admin.|2026-05-18T05:33:30.208436500|INFO|false
+N1011|jio@gmail.com|E-Ticket Booked|Booking Successful: You have successfully booked your e-ticket.|2026-05-18T05:34:45.771294800|SUCCESS|false
+N1012|admin@event.com|Login Successful|You logged into your account successfully.|2026-05-18T05:35:10.614454700|INFO|false
+N1013|lioon5@gmail.com|Account Created|Your account has been registered successfully.|2026-05-18T05:36:48.906028300|SUCCESS|false
+N1014|admin@event.com|Login Successful|You logged into your account successfully.|2026-05-18T05:37:42.783829600|INFO|false
+N1015|michel@gmail.com|E-Ticket Booked|Booking Successful: You have successfully booked your e-ticket.|2026-05-18T10:28:23.921460800|SUCCESS|true
+N1016|admin@event.com|Login Successful|You logged into your account successfully.|2026-05-18T11:34:20.911625100|INFO|false
+N1017|michel@gmail.com|Login Successful|You logged into your account successfully.|2026-05-18T11:57:01.045298100|INFO|false
+N1018|admin@event.com|Login Successful|You logged into your account successfully.|2026-05-18T11:57:37.119563300|INFO|false
+N1019|michel@gmail.com|Login Successful|You logged into your account successfully.|2026-05-18T11:58:24.834464600|INFO|false
+N1020|michel@gmail.com|E-Ticket Booked|Booking Successful: You have successfully booked your e-ticket.|2026-05-18T12:23:09.816605|SUCCESS|false
+N1021|admin@event.com|Login Successful|You logged into your account successfully.|2026-05-18T12:27:55.683896|INFO|false
+N1022|michel@gmail.com|Login Successful|You logged into your account successfully.|2026-05-18T12:28:56.881157600|INFO|false
+N1023|michel@gmail.com|E-Ticket Booked|Booking Successful: You have successfully booked your e-ticket.|2026-05-18T12:30:21.587154|SUCCESS|false
+N1024|admin@event.com|Login Successful|You logged into your account successfully.|2026-05-18T12:31:01.857573|INFO|false
+N1025|michel@gmail.com|Login Successful|You logged into your account successfully.|2026-05-18T12:43:14.201520900|INFO|false
+N1026|michel@gmail.com|Login Successful|You logged into your account successfully.|2026-05-18T12:44:22.619834800|INFO|false
+N1027|michel@gmail.com|E-Ticket Booked|Booking Successful: You have successfully booked your e-ticket.|2026-05-18T13:29:09.350519|SUCCESS|false
+N1028|admin@event.com|Login Successful|You logged into your account successfully.|2026-05-18T13:39:07.664103700|INFO|false
+N1029|michel@gmail.com|Login Successful|You logged into your account successfully.|2026-05-18T13:40:25.149491800|INFO|false
